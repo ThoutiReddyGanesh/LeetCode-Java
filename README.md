@@ -227,6 +227,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
+| [3774-absolute-difference-between-maximum-and-minimum-k-elements](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/3774-absolute-difference-between-maximum-and-minimum-k-elements) |
 | [3898-find-the-degree-of-each-vertex](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/3898-find-the-degree-of-each-vertex) |
 | [3978-unique-middle-element](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/3978-unique-middle-element) |
 | [4011-count-subarrays-with-even-odd-ratio-i](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/4011-count-subarrays-with-even-odd-ratio-i) |
@@ -479,6 +480,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2441-largest-positive-integer-that-exists-with-its-negative](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/2441-largest-positive-integer-that-exists-with-its-negative) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3467-transform-array-by-parity](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/3467-transform-array-by-parity) |
+| [3774-absolute-difference-between-maximum-and-minimum-k-elements](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/3774-absolute-difference-between-maximum-and-minimum-k-elements) |
 | [4014-minimum-total-price-after-applying-discounts](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/4014-minimum-total-price-after-applying-discounts) |
 ## Divide and Conquer
 |  |
