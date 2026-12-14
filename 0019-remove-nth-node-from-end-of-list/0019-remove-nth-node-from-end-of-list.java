@@ -10,7 +10,7 @@
  */
 class Solution {
     public ListNode removeNthFromEnd(ListNode head, int n) {
-       ArrayList<Integer> al=new ArrayList<>();
+      /* ArrayList<Integer> al=new ArrayList<>();
        ListNode temp=head;
        while(temp!=null){
             al.add(temp.val);
@@ -31,5 +31,19 @@ class Solution {
             }
        }
        return newhead;
+    }
+}*/
+ListNode slow=head;
+ListNode fast=head;
+ListNode prev=null;
+for(int i=0;i<n;i++) fast=fast.next;
+while(fast!=null){
+    prev=slow;
+    slow=slow.next;
+    fast=fast.next;
+}
+if(prev==null) return head.next;
+prev.next=slow.next;
+return head;
     }
 }
