@@ -3,24 +3,26 @@ class Solution {
         int arr[]=new int[nums.length];
         int i=0;
         int j=0;
-
         while(i<nums.length){
-            if(nums[i]<pivot) arr[j++]=nums[i];
-            i++;
-        }
-
+            if(nums[i]<pivot){
+                arr[j]=nums[i];
+                j++;}
+                i++;
+            }
         i=0;
         while(i<nums.length){
-            if(nums[i]==pivot) arr[j++]=nums[i];
-            i++;
-        }
-
+            if(nums[i]==pivot){
+                arr[j]=nums[i];
+                j++;}
+                i++;
+            }
         i=0;
         while(i<nums.length){
-            if(nums[i]>pivot) arr[j++]=nums[i];
-            i++;
-        }
-
-        return arr;
+            if(nums[i]>pivot){
+                arr[j]=nums[i];
+                j++;}
+                i++;
+            }
+    return arr; 
     }
 }
