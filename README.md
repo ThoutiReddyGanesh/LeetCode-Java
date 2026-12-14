@@ -413,6 +413,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1143-longest-common-subsequence](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/1143-longest-common-subsequence) |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
 | [1328-break-a-palindrome](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/1328-break-a-palindrome) |
+| [1392-longest-happy-prefix](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/1392-longest-happy-prefix) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1678-goal-parser-interpretation](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/1678-goal-parser-interpretation) |
 | [1768-merge-strings-alternately](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/1768-merge-strings-alternately) |
@@ -700,14 +701,17 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [1392-longest-happy-prefix](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/1392-longest-happy-prefix) |
 ## Z Algorithm
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [1392-longest-happy-prefix](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/1392-longest-happy-prefix) |
 ## Knuth–Morris–Pratt Algorithm
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [1392-longest-happy-prefix](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/1392-longest-happy-prefix) |
 ## Boyer–Moore String-Search Algorithm
 |  |
 | ------- |
@@ -986,6 +990,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0705-design-hashset](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/0706-design-hashmap) |
+| [1392-longest-happy-prefix](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/1392-longest-happy-prefix) |
 ## Monotonic Queue
 |  |
 | ------- |
@@ -1002,4 +1007,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0899-orderly-queue](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/0899-orderly-queue) |
+## Rolling Hash
+|  |
+| ------- |
+| [1392-longest-happy-prefix](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/1392-longest-happy-prefix) |
 <!---LeetCode Topics End-->
