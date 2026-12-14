@@ -1,60 +1,29 @@
 class Solution {
     public boolean backspaceCompare(String s,String t) {
-
-        StringBuilder a=new StringBuilder(s);
-        StringBuilder b=new StringBuilder(t);
-
-        int i=0;
-        int j=0;
-
-        while(j<a.length()) {
-
-            if(a.charAt(j)!='#') {
-                i++;
-                j++;
-            }
+        Stack<Character> st1=new Stack<>();
+        Stack<Character> st2=new Stack<>();
+        for(int i=0;i<s.length();i++){
+            if(s.charAt(i)!='#') st1.push(s.charAt(i));
             else {
-                if(i==0) {
-                    a.deleteCharAt(i);
-                    i=0;
-                    j=0;
-                }
-                else {
-                    i--;
-                    a.deleteCharAt(j);
-                    a.deleteCharAt(i);
-                    i=0;
-                    j=0;
-                }
-            }
+                if(!st1.isEmpty()) st1.pop();
         }
-
-        i=0;
-        j=0;
-
-        while(j<b.length()) {
-
-            if(b.charAt(j)!='#') {
-                i++;
-                j++;
-            }
+        }
+        for(int i=0;i<t.length();i++){
+            if(t.charAt(i)!='#') st2.push(t.charAt(i));
             else {
-                if(i==0) {
-                    b.deleteCharAt(j);
-                    i=0;
-                    j=0;
-                }
-                else {
-                    i--;
-                    b.deleteCharAt(j);
-                    b.deleteCharAt(i);
-                    i=0;
-                    j=0;
-                }
-            }
+                  if(!st2.isEmpty()) st2.pop();
         }
-
-        return a.toString().equals(b.toString());
+        }
+        String x="";
+        String y="";
+        while(!st1.isEmpty()){
+            x+=st1.pop();
+        }
+         while(!st2.isEmpty()){
+            y+=st2.pop();
+        }
+        if(x.equals(y)) return true;
+    return false;
     }
 }
 
