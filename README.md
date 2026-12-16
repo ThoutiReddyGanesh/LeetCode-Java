@@ -274,6 +274,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0017-letter-combinations-of-a-phone-number](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0041-first-missing-positive](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/0041-first-missing-positive) |
 | [0073-set-matrix-zeroes](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/0073-set-matrix-zeroes) |
+| [0127-word-ladder](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/0127-word-ladder) |
 | [0141-linked-list-cycle](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/0142-linked-list-cycle-ii) |
 | [0160-intersection-of-two-linked-lists](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/0160-intersection-of-two-linked-lists) |
@@ -386,6 +387,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0038-count-and-say](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/0038-count-and-say) |
 | [0079-word-search](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/0079-word-search) |
 | [0125-valid-palindrome](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/0125-valid-palindrome) |
+| [0127-word-ladder](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/0127-word-ladder) |
 | [0151-reverse-words-in-a-string](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/0151-reverse-words-in-a-string) |
 | [0165-compare-version-numbers](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/0165-compare-version-numbers) |
 | [0168-excel-sheet-column-title](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/0168-excel-sheet-column-title) |
@@ -943,6 +945,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0112-path-sum](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/0112-path-sum) |
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/0116-populating-next-right-pointers-in-each-node) |
 | [0117-populating-next-right-pointers-in-each-node-ii](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/0117-populating-next-right-pointers-in-each-node-ii) |
+| [0127-word-ladder](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/0127-word-ladder) |
 | [0200-number-of-islands](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/0200-number-of-islands) |
 | [0226-invert-binary-tree](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/0226-invert-binary-tree) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/0297-serialize-and-deserialize-binary-tree) |
@@ -1095,4 +1098,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0797-all-paths-from-source-to-target](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/0797-all-paths-from-source-to-target) |
+## Bidirectional Search
+|  |
+| ------- |
+| [0127-word-ladder](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/0127-word-ladder) |
 <!---LeetCode Topics End-->
