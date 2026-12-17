@@ -416,6 +416,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0451-sort-characters-by-frequency](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/0451-sort-characters-by-frequency) |
 | [0520-detect-capital](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/0520-detect-capital) |
 | [0567-permutation-in-string](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/0567-permutation-in-string) |
+| [0649-dota2-senate](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/0649-dota2-senate) |
 | [0678-valid-parenthesis-string](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/0678-valid-parenthesis-string) |
 | [0680-valid-palindrome-ii](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/0680-valid-palindrome-ii) |
 | [0709-to-lower-case](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/0709-to-lower-case) |
@@ -630,6 +631,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0055-jump-game](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/0055-jump-game) |
 | [0134-gas-station](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/0134-gas-station) |
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
+| [0649-dota2-senate](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/0649-dota2-senate) |
 | [0678-valid-parenthesis-string](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/0678-valid-parenthesis-string) |
 | [0680-valid-palindrome-ii](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/0680-valid-palindrome-ii) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/0921-minimum-add-to-make-parentheses-valid) |
@@ -642,6 +644,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0239-sliding-window-maximum](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/0239-sliding-window-maximum) |
 | [0387-first-unique-character-in-a-string](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/0387-first-unique-character-in-a-string) |
+| [0649-dota2-senate](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/0649-dota2-senate) |
 | [0918-maximum-sum-circular-subarray](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/0918-maximum-sum-circular-subarray) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/1823-find-the-winner-of-the-circular-game) |
