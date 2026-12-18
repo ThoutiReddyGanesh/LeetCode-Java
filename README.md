@@ -250,6 +250,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2149-rearrange-array-elements-by-sign](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/2161-partition-array-according-to-given-pivot) |
 | [2164-sort-even-and-odd-indices-independently](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/2164-sort-even-and-odd-indices-independently) |
+| [2332-the-latest-time-to-catch-a-bus](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/2332-the-latest-time-to-catch-a-bus) |
 | [2441-largest-positive-integer-that-exists-with-its-negative](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/2441-largest-positive-integer-that-exists-with-its-negative) |
 | [2460-apply-operations-to-an-array](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/2460-apply-operations-to-an-array) |
 | [2553-separate-the-digits-in-an-array](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/2553-separate-the-digits-in-an-array) |
@@ -381,6 +382,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/2161-partition-array-according-to-given-pivot) |
+| [2332-the-latest-time-to-catch-a-bus](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/2332-the-latest-time-to-catch-a-bus) |
 | [2441-largest-positive-integer-that-exists-with-its-negative](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/2441-largest-positive-integer-that-exists-with-its-negative) |
 | [2460-apply-operations-to-an-array](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/2460-apply-operations-to-an-array) |
 | [4014-minimum-total-price-after-applying-discounts](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/4014-minimum-total-price-after-applying-discounts) |
@@ -515,6 +517,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0744-find-smallest-letter-greater-than-target](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/0744-find-smallest-letter-greater-than-target) |
 | [1004-max-consecutive-ones-iii](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/1004-max-consecutive-ones-iii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/1385-find-the-distance-value-between-two-arrays) |
+| [2332-the-latest-time-to-catch-a-bus](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/2332-the-latest-time-to-catch-a-bus) |
 ## Interactive
 |  |
 | ------- |
@@ -576,6 +579,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1877-minimize-maximum-pair-sum-in-array](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/1877-minimize-maximum-pair-sum-in-array) |
 | [2148-count-elements-with-strictly-smaller-and-greater-elements](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/2148-count-elements-with-strictly-smaller-and-greater-elements) |
 | [2164-sort-even-and-odd-indices-independently](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/2164-sort-even-and-odd-indices-independently) |
+| [2332-the-latest-time-to-catch-a-bus](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/2332-the-latest-time-to-catch-a-bus) |
 | [2441-largest-positive-integer-that-exists-with-its-negative](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/2441-largest-positive-integer-that-exists-with-its-negative) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3467-transform-array-by-parity](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/3467-transform-array-by-parity) |
