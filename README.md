@@ -179,6 +179,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0496-next-greater-element-i](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/0496-next-greater-element-i) |
 | [0525-contiguous-array](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/0525-contiguous-array) |
 | [0560-subarray-sum-equals-k](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/0560-subarray-sum-equals-k) |
+| [0561-array-partition](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/0561-array-partition) |
 | [0605-can-place-flowers](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/0605-can-place-flowers) |
 | [0628-maximum-product-of-three-numbers](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/0628-maximum-product-of-three-numbers) |
 | [0643-maximum-average-subarray-i](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/0643-maximum-average-subarray-i) |
@@ -551,6 +552,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
 | [0455-assign-cookies](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/0455-assign-cookies) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [0561-array-partition](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/0561-array-partition) |
 | [0628-maximum-product-of-three-numbers](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/0628-maximum-product-of-three-numbers) |
 | [0791-custom-sort-string](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/0791-custom-sort-string) |
 | [0899-orderly-queue](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/0899-orderly-queue) |
@@ -619,6 +621,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0347-top-k-frequent-elements](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/0347-top-k-frequent-elements) |
 | [0387-first-unique-character-in-a-string](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/0387-first-unique-character-in-a-string) |
 | [0451-sort-characters-by-frequency](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/0451-sort-characters-by-frequency) |
+| [0561-array-partition](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/0561-array-partition) |
 | [0912-sort-an-array](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/0912-sort-an-array) |
 | [1051-height-checker](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/1051-height-checker) |
 | [1267-count-servers-that-communicate](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/1267-count-servers-that-communicate) |
@@ -636,6 +639,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0134-gas-station](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/0134-gas-station) |
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
 | [0455-assign-cookies](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/0455-assign-cookies) |
+| [0561-array-partition](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/0561-array-partition) |
 | [0605-can-place-flowers](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/0605-can-place-flowers) |
 | [0649-dota2-senate](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/0649-dota2-senate) |
 | [0678-valid-parenthesis-string](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/0678-valid-parenthesis-string) |
