@@ -943,6 +943,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0547-number-of-provinces](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/0547-number-of-provinces) |
 | [0617-merge-two-binary-trees](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/0617-merge-two-binary-trees) |
 | [0637-average-of-levels-in-binary-tree](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/0637-average-of-levels-in-binary-tree) |
+| [0684-redundant-connection](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/0684-redundant-connection) |
 | [0695-max-area-of-island](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/0733-flood-fill) |
 | [0785-is-graph-bipartite](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/0785-is-graph-bipartite) |
@@ -1023,6 +1024,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0547-number-of-provinces](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/0547-number-of-provinces) |
 | [0617-merge-two-binary-trees](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/0617-merge-two-binary-trees) |
 | [0637-average-of-levels-in-binary-tree](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/0637-average-of-levels-in-binary-tree) |
+| [0684-redundant-connection](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/0684-redundant-connection) |
 | [0695-max-area-of-island](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/0733-flood-fill) |
 | [0785-is-graph-bipartite](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/0785-is-graph-bipartite) |
@@ -1093,6 +1095,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0200-number-of-islands](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/0547-number-of-provinces) |
+| [0684-redundant-connection](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/0684-redundant-connection) |
 | [0695-max-area-of-island](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/0695-max-area-of-island) |
 | [0785-is-graph-bipartite](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/0785-is-graph-bipartite) |
 | [1254-number-of-closed-islands](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/1254-number-of-closed-islands) |
@@ -1114,6 +1117,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0207-course-schedule](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/0210-course-schedule-ii) |
 | [0547-number-of-provinces](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/0547-number-of-provinces) |
+| [0684-redundant-connection](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/0684-redundant-connection) |
 | [0785-is-graph-bipartite](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/0785-is-graph-bipartite) |
 | [0797-all-paths-from-source-to-target](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/0797-all-paths-from-source-to-target) |
 | [0802-find-eventual-safe-states](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/0802-find-eventual-safe-states) |
