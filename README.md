@@ -432,6 +432,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0389-find-the-difference](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/0389-find-the-difference) |
 | [0392-is-subsequence](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/0392-is-subsequence) |
 | [0394-decode-string](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/0394-decode-string) |
+| [0402-remove-k-digits](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/0402-remove-k-digits) |
 | [0412-fizz-buzz](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/0412-fizz-buzz) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0443-string-compression](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/0443-string-compression) |
@@ -671,6 +672,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0011-container-with-most-water](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/0011-container-with-most-water) |
 | [0055-jump-game](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/0055-jump-game) |
 | [0134-gas-station](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/0134-gas-station) |
+| [0402-remove-k-digits](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/0402-remove-k-digits) |
 | [0435-non-overlapping-intervals](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/0435-non-overlapping-intervals) |
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
 | [0455-assign-cookies](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/0455-assign-cookies) |
@@ -710,6 +712,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0155-min-stack](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/0155-min-stack) |
 | [0234-palindrome-linked-list](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/0234-palindrome-linked-list) |
 | [0394-decode-string](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/0394-decode-string) |
+| [0402-remove-k-digits](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/0402-remove-k-digits) |
 | [0496-next-greater-element-i](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/0496-next-greater-element-i) |
 | [0678-valid-parenthesis-string](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/0678-valid-parenthesis-string) |
 | [0682-baseball-game](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/0682-baseball-game) |
@@ -845,6 +848,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0042-trapping-rain-water](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/0042-trapping-rain-water) |
 | [0084-largest-rectangle-in-histogram](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/0084-largest-rectangle-in-histogram) |
+| [0402-remove-k-digits](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/0402-remove-k-digits) |
 | [0496-next-greater-element-i](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/0496-next-greater-element-i) |
 | [0739-daily-temperatures](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/0739-daily-temperatures) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
