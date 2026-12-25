@@ -231,6 +231,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
 | [1480-running-sum-of-1d-array](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/1480-running-sum-of-1d-array) |
 | [1491-average-salary-excluding-the-minimum-and-maximum-salary](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/1491-average-salary-excluding-the-minimum-and-maximum-salary) |
+| [1509-minimum-difference-between-largest-and-smallest-value-in-three-moves](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/1509-minimum-difference-between-largest-and-smallest-value-in-three-moves) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1572-matrix-diagonal-sum](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/1572-matrix-diagonal-sum) |
 | [1672-richest-customer-wealth](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/1672-richest-customer-wealth) |
@@ -597,6 +598,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1491-average-salary-excluding-the-minimum-and-maximum-salary](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/1491-average-salary-excluding-the-minimum-and-maximum-salary) |
+| [1509-minimum-difference-between-largest-and-smallest-value-in-three-moves](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/1509-minimum-difference-between-largest-and-smallest-value-in-three-moves) |
 | [1710-maximum-units-on-a-truck](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/1710-maximum-units-on-a-truck) |
 | [1877-minimize-maximum-pair-sum-in-array](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/1877-minimize-maximum-pair-sum-in-array) |
 | [2148-count-elements-with-strictly-smaller-and-greater-elements](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/2148-count-elements-with-strictly-smaller-and-greater-elements) |
@@ -687,6 +689,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0942-di-string-match](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/0942-di-string-match) |
 | [1005-maximize-sum-of-array-after-k-negations](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/1005-maximize-sum-of-array-after-k-negations) |
 | [1328-break-a-palindrome](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/1328-break-a-palindrome) |
+| [1509-minimum-difference-between-largest-and-smallest-value-in-three-moves](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/1509-minimum-difference-between-largest-and-smallest-value-in-three-moves) |
 | [1710-maximum-units-on-a-truck](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/1710-maximum-units-on-a-truck) |
 | [1877-minimize-maximum-pair-sum-in-array](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/1877-minimize-maximum-pair-sum-in-array) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/2567-minimum-score-by-changing-two-elements) |
