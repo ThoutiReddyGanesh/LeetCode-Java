@@ -209,6 +209,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0997-find-the-town-judge](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/0997-find-the-town-judge) |
 | [1004-max-consecutive-ones-iii](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/1004-max-consecutive-ones-iii) |
 | [1005-maximize-sum-of-array-after-k-negations](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/1005-maximize-sum-of-array-after-k-negations) |
+| [1013-partition-array-into-three-parts-with-equal-sum](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/1013-partition-array-into-three-parts-with-equal-sum) |
 | [1046-last-stone-weight](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/1046-last-stone-weight) |
 | [1051-height-checker](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/1051-height-checker) |
 | [1089-duplicate-zeros](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/1089-duplicate-zeros) |
@@ -692,6 +693,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [0942-di-string-match](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/0942-di-string-match) |
 | [1005-maximize-sum-of-array-after-k-negations](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/1005-maximize-sum-of-array-after-k-negations) |
+| [1013-partition-array-into-three-parts-with-equal-sum](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/1013-partition-array-into-three-parts-with-equal-sum) |
 | [1328-break-a-palindrome](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/1328-break-a-palindrome) |
 | [1509-minimum-difference-between-largest-and-smallest-value-in-three-moves](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/1509-minimum-difference-between-largest-and-smallest-value-in-three-moves) |
 | [1710-maximum-units-on-a-truck](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/1710-maximum-units-on-a-truck) |
