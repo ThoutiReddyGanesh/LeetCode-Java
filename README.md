@@ -59,6 +59,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3754-concatenate-non-zero-digits-and-multiply-by-sum-i](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/3754-concatenate-non-zero-digits-and-multiply-by-sum-i) |
 | [3870-count-commas-in-range](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/3870-count-commas-in-range) |
+| [3894-traffic-signal-color](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/3894-traffic-signal-color) |
 ## Simulation
 |  |
 | ------- |
@@ -87,6 +88,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2553-separate-the-digits-in-an-array](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/2553-separate-the-digits-in-an-array) |
 | [3498-reverse-degree-of-a-string](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/3498-reverse-degree-of-a-string) |
 | [3842-toggle-light-bulbs](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/3894-traffic-signal-color) |
 ## Number Theory
 |  |
 | ------- |
@@ -485,6 +487,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3163-string-compression-iii](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/3163-string-compression-iii) |
 | [3274-check-if-two-chessboard-squares-have-the-same-color](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/3274-check-if-two-chessboard-squares-have-the-same-color) |
 | [3498-reverse-degree-of-a-string](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/3498-reverse-degree-of-a-string) |
+| [3894-traffic-signal-color](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/3894-traffic-signal-color) |
 ## Linked List
 |  |
 | ------- |
