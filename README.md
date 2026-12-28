@@ -33,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0628-maximum-product-of-three-numbers](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/0628-maximum-product-of-three-numbers) |
 | [0633-sum-of-square-numbers](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/0633-sum-of-square-numbers) |
 | [0899-orderly-queue](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/0899-orderly-queue) |
+| [1025-divisor-game](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/1025-divisor-game) |
 | [1137-n-th-tribonacci-number](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/1137-n-th-tribonacci-number) |
 | [1185-day-of-the-week](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/1185-day-of-the-week) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
@@ -785,6 +786,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0678-valid-parenthesis-string](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/0678-valid-parenthesis-string) |
 | [0746-min-cost-climbing-stairs](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/0746-min-cost-climbing-stairs) |
 | [0918-maximum-sum-circular-subarray](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/0918-maximum-sum-circular-subarray) |
+| [1025-divisor-game](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/1025-divisor-game) |
 | [1137-n-th-tribonacci-number](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/1137-n-th-tribonacci-number) |
 | [1143-longest-common-subsequence](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/1143-longest-common-subsequence) |
 | [1277-count-square-submatrices-with-all-ones](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/1277-count-square-submatrices-with-all-ones) |
@@ -1097,6 +1099,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0292-nim-game](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/0292-nim-game) |
+| [1025-divisor-game](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/1025-divisor-game) |
 ## Minimax
 |  |
 | ------- |
@@ -1105,6 +1108,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0292-nim-game](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/0292-nim-game) |
+| [1025-divisor-game](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/1025-divisor-game) |
 ## Nim Game
 |  |
 | ------- |
@@ -1113,6 +1117,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0292-nim-game](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/0292-nim-game) |
+| [1025-divisor-game](https://github.com/ThoutiReddyGanesh/LeetCode-Java/tree/master/1025-divisor-game) |
 ## Binary Search Tree
 |  |
 | ------- |
